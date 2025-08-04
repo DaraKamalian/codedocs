@@ -1,0 +1,38 @@
+# FastAPI and web framework
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+aiofiles
+
+# LangChain and AI
+langchain
+langchain-neo4j
+langchain-openai
+langchain-community
+openai
+
+# Neo4j integration
+neo4j
+
+# Data processing
+pydantic
+pydantic-settings
+pandas
+numpy
+
+# Async and utilities
+aiohttp
+python-json-logger
+typer
+python-dotenv
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+# Development
+black
+isort
+flake8

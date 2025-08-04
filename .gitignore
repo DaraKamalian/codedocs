@@ -1,0 +1,48 @@
+# Dependencies
+/vendor/
+composer.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+/logs/
+*.log
+
+# Cache
+.phpunit.cache/
+/build/
+
+# Environment
+.env
+.env.local
+venv/
+# Neo4j data (when running locally)
+/data/neo4j/
+
+# Exports
+/exports/
+
+# Temporary files
+/tmp/
+*.tmp
+
+# Coverage reports
+/coverage/
+clover.xml
+
+# PHPUnit results
+phpunit.xml.dist
+
+# Composer
+composer.phar
+
+symfony-7.4/
